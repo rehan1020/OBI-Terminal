@@ -323,3 +323,8 @@ Volume regime  = current_5m_volume / session_avg_5m_volume
 - Broadcast loop remains at `500ms` (2Hz).
 - Expected overhead is low and should be negligible relative to existing ingest/broadcast cost.
 - If needed, these context values can be cached at 1s cadence without changing payload contract.
+
+
+##NOTE
+
+- Any losses occurred due to the use of this project is not the responsibility of the creator.
