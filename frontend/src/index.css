@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global overrides */
+body {
+  margin: 0;
+  font-family: 'Inter', 'SF Pro', system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f1117;
+}
+::-webkit-scrollbar-thumb {
+  background: #2a2e3e;
+  border-radius: 3px;
+}
+
+/* Order book DOM ladder */
+.ob-container::-webkit-scrollbar {
+  width: 4px;
+}
+.ob-container::-webkit-scrollbar-track {
+  background: #1f2937;
+}
+.ob-container::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 2px;
+}
+
+.ob-row {
+  transition: background-color 0.1s ease-out;
+  user-select: none;
+}
